@@ -1,0 +1,45 @@
+/* ESTILOS GENERALES PARA LA APP */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f172a; /* Color oscuro CIT */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* REGLAS CRÍTICAS PARA LA IMPRESIÓN DEL REPORTE CIT */
+@media print {
+  /* 1. Ocultamos el Sidebar y cualquier elemento con la clase .no-print */
+  aside, 
+  .no-print, 
+  button, 
+  header {
+    display: none !important;
+  }
+
+  /* 2. Ajustamos el contenido principal para que ocupe toda la hoja */
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+
+  /* 3. Forzamos el fondo blanco para ahorrar tinta y cumplir formalidad */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* 4. Evitamos que el reporte se corte a mitad de una tabla */
+  table {
+    page-break-inside: auto;
+  }
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+}
