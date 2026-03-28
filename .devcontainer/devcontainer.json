@@ -7,7 +7,7 @@
 	"features": {
 		"ghcr.io/devcontainers/features/python:1": {},
 		"ghcr.io/jlaundry/devcontainer-features/mssql-odbc-driver:1": {},
-		"ghcr.io/devcontainer-config/features/dot-config:3": {}
+		"ghcr.io/devcontainer-config/features/dot-config:4": {}
 	},
 	"customizations": {
 		"vscode": {
